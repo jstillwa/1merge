@@ -4,7 +4,7 @@ go 1.24.0
 
 require (
 	github.com/spf13/cobra v1.10.1
-	golang.org/x/net v0.47.0
+	golang.org/x/net v0.50.0
 )
 
 require (
